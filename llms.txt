@@ -1,0 +1,97 @@
+# Imam Safi'i
+
+> Senior Backend Engineer, Fullstack Developer and AI Engineer based in Jakarta / Surabaya, Indonesia, open for remote work. 10+ years building high-performance backends (Go microservices, multi-tenant platforms, payment and banking integrations) for e-commerce, retail POS, enterprise ERP/SAP, fintech banking and government platforms. Now building with RAG and LLMs.
+
+Website: https://mwimam.github.io/
+CV (PDF, English): https://mwimam.github.io/assets/cv/CV_Imam_Safii_EN.pdf
+
+## About
+
+- Software Engineer with 10+ years of experience building high-performance systems and robust database architectures.
+- Scaled Indonesian e-commerce platforms (Jamtangan.com, Voila.id), digitalized the national HR platform at Komdigi, and integrated multi-vendor systems (SAP, Ramco, Falcon) at ABM Investama.
+- Delivered microservices with Clean Architecture, GraphQL, REST, gRPC, multi-tenant SaaS and event-driven systems. Experienced in system integration, RBAC and security hardening.
+- Expanding into AI Engineering: RAG pipelines with FAISS, Gemini embeddings and LLM-powered answers with sources; LLM integration and prompt engineering.
+- Highlights: 7+ Go microservices; 5 bank Host-to-Host integrations; rebuilt a failing report pipeline from >30 min to under 3s with a 99% success rate.
+- Open to international remote opportunities (Singapore, Malaysia, or anywhere).
+
+## Experience
+
+### Senior Backend Engineer, PT Ming Jaya Sejahtera (Jamtangan.com, Voila.id, Catalyst), 2018–2026
+
+- Jamtangan.com, PHP backend (2018–2021): backend for mobile app and web (homepage, search, cart, checkout, member, event, payment, transaction history); SPRINT and DOKU payment gateways; voucher payment, flash sale and event sale; inventory management (catalog, stock, purchasing, transfer, returns, omnichannel shipping) that significantly reduced out-of-stock incidents.
+- Jamtangan.com, Go backend redesign (2021–2022): led the Go rewrite of homepage, search, cart, checkout, member, campaign, payment and transaction history; re-integrated shipping (JNE, J&T, SiCepat, SAP Express, GoSend, Grab) and payments (SPRINT, DOKU, Midtrans, BCA, BNI).
+- Voila.id, reseller and retail platform (Go, 2023–2025): reseller promotion point system integrated with the Voila core system; Voila marketplace (seller registration, listing, fulfillment, sales reimbursement); maintained Voucher API, Account API and GraphQL subgraphs for XMS.
+- Catalyst, multi-tenant unified system (Go, 2025–2026): multi-tenant Catalyst merging Voila and Jamtangan.com, focused on the adapter layer bridging legacy systems; 7+ Go microservices (Inventory, Order, Fulfillment, Payment, Logistic, Asset, UAM) plus complaint, resolution and return management.
+- Stack: Go, go-chi, gqlgen, GraphQL, gRPC, PHP, Lumen, MySQL, PostgreSQL, Redis, RabbitMQ, NSQ, Elasticsearch, Jaeger, AWS.
+
+### Software Engineer Consultant (Freelance), PT Sinergi Informatika Semen Indonesia, 2021–2026
+
+- CRM Sales Visit Report, PT Solusi Bangun Indonesia (2021): recreated a daily sales-visit report that often failed in production and took >30 min. Result: 99% success, <3s (Go, MongoDB, PostgreSQL).
+- POS Retail Web & Apps, PT Solusi Bangun Indonesia (2021–2023): backend for catalog, customer, sales, distributor, cart, order, payment, stock, voucher and discount; deployed across all building-material stores in every region (Laravel, PostgreSQL).
+- Digital Reporting GHoPO, Semen Indonesia (2023): vendor schedule management backend with import/export/validation for planning vs. realization, plus an environmental document API; centralized real-time plant operational data (production, maintenance, QC, SHE, TPM).
+- System Management Software Maintenance, PT ABM Investama Tbk (2023): Falcon employee CSV via SFTP scheduler, Ramco journal migration, SAP journal submit/paid, SAP HCM reverse, FCM push; Falcon, Ramco and SAP synced automatically.
+- 12RI/ICRI Application, Semen Indonesia Group (2023): lab testing and research repository with SNI/ASTM templates, supervisor approval, LHU/SHU generation with watermark and QR, document access control.
+- National Digital HR Platform, Komdigi (2023–2026): Occupation Map, Occupation, SKKNI, Media Release and Event modules; later RBAC and security hardening. Now a reference standard for national digital HR competencies, with fewer vulnerability incidents.
+- Insurance Management System, PT ABM Investama Tbk (2026): master data, New Policy and Renewal modules automating the insurance coverage lifecycle end-to-end.
+- e-Budget, PTPN IV (2023): bug fixing on the e-budget system (CodeIgniter).
+- Stack: Laravel, Go, PostgreSQL, MongoDB, React.js, jQuery, Node.js, SFTP, SAP, Firebase, RBAC.
+
+### PHP Programmer, PT Sinergi Informatika Semen Indonesia, 2017–2018
+
+- Host-to-Host (H2H) integration with 5 banks (Mandiri, BNI, BRI, BCA, Nagari) for distributor finance and payments.
+- MT940 auto-reconciliation for bank statement matching.
+- Plant notification system computing MTBF and MTTR, significantly reducing machine idle time.
+- Telegram bot for workcenter notifications, GIS-mapped asset management, real-time BOD dashboard, E-Service app, and E-Parking for GMF AeroAsia.
+- Stack: PHP, CodeIgniter, Oracle, H2H banking, MT940, GIS.
+
+### Previous and freelance, 2012–2018
+
+- Freelance Developer (2016–2018): 4+ web and desktop projects, including Inventory Monitoring (PTPN XII), Student Admissions (Intersky), Yamaha Repair Shop, and Mustahiq Aid Distribution with the SMART method (Baznas Samarinda).
+- Final project (2016): official travel management information system for PT Perkebunan Nusantara XII (CodeIgniter, MySQL).
+- Desktop Developer (2015): employee promotion eligibility app for PT Layindo Surya Gemilang (VB.NET).
+- Lab Assistant (2012–2013): taught Java programming and MS SQL Server at STIKOM Surabaya.
+
+## Selected projects
+
+- [Jamtangan.com: PHP to Go (2021–2022)](https://mwimam.github.io/#projects): redesigned the PHP backend as Go services with Clean Architecture. Shipping on JNE, J&T, SiCepat, GoSend and Grab; payments on Midtrans, DOKU, BCA and BNI.
+- [Catalyst: one platform, many brands (2025–2026)](https://mwimam.github.io/#projects): multi-tenant platform that unified Voila and Jamtangan.com on 7+ Go microservices (inventory, order, fulfillment, payment, logistic, asset, user access), with a legacy adapter layer so old and new systems could coexist during migration.
+- [Komdigi: national HR platform (2023–2026)](https://mwimam.github.io/#projects): occupation map, SKKNI competency standards and role-based access for the national digital HR platform, plus its security hardening (Laravel, React).
+- Payment and banking integrations: Midtrans, DOKU, SPRINT, BCA and BNI payment gateways, Host-to-Host with 5 banks, MT940 auto-reconciliation.
+- Multi-vendor enterprise sync: automated data flows between SAP FICO, Ramco and Falcon via SFTP schedulers.
+- [Visual showcase](https://mwimam.github.io/#portfolio): screenshots of Jamtangan.com, Voila.id, AksesToko, Catalyst/XMS backoffice, POS systems, Komdigi, ABM Insurance and 12RI/ICRI.
+
+## Domains
+
+- Product and catalog: catalog, items, search, listing and marketplace sellers.
+- Order and checkout: cart, checkout, vouchers, flash and event sales, returns.
+- Payment and finance: gateways, bank H2H, MT940, SAP journals, reimbursement.
+- Inventory and stock: stock, purchasing, transfers, out-of-stock reduction logic.
+- Logistics and fulfillment: JNE, J&T, SiCepat, GoSend, Grab and omnichannel shipping.
+- Retail POS: store POS for retail and building-material chains.
+- Multi-tenant SaaS: tenant isolation, switching, UAM and legacy adapters.
+- Government and enterprise: national HR platform, ERP/SAP sync, insurance, lab systems.
+
+## Skills
+
+- Languages: Go (Golang), PHP, Python, Node.js, JavaScript, Java, VB.NET, SQL.
+- Backend frameworks and frontend: go-chi, gqlgen (GraphQL), Laravel, Lumen, CodeIgniter, REST API, gRPC / Protobuf, Vue.js, React.js, Inertia, jQuery, Blade.
+- Databases and storage: PostgreSQL, MySQL, Oracle, MS SQL Server, Redis, MongoDB, FAISS (vector), Elasticsearch, database design.
+- Messaging and queues: RabbitMQ (direct and fanout exchange), NSQ, Pub/Sub, message queues.
+- Cloud and DevOps: AWS, Docker, docker-compose, Git, CI/CD, SonarQube, Jaeger tracing, Kibana, Apache Superset, Conventional Commits.
+- Architecture and enterprise: Clean Architecture, microservices, monolith, system design, multi-tenant SaaS, event-driven, distributed systems, RBAC, SAP FICO, SAP ABAP, Oracle DBA.
+- AI/ML: RAG, FAISS, LLM integration, OpenAI-compatible API, prompt engineering, Gemini embedding, pypdf.
+
+## Education & certificates
+
+- B.Sc. Information Systems, Universitas Dinamika (formerly STIKOM Surabaya), 2011–2016.
+- Oracle Database 11g OCA (Administrator Certified Associate), 2014.
+- Professional Certification, Application Developer, SAC ITS (2010–2011).
+
+## Contact & links
+
+- Email: imamsyafiisatu@gmail.com
+- WhatsApp: +62 812-3250-5657 (https://wa.me/6281232505657)
+- LinkedIn: https://www.linkedin.com/in/imamsyafii05
+- GitHub: https://github.com/mwimam
+- [CV (PDF)](https://mwimam.github.io/assets/cv/CV_Imam_Safii_EN.pdf)
+- [Website](https://mwimam.github.io/)

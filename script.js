@@ -75,6 +75,15 @@ document.addEventListener('DOMContentLoaded', function () {
   } catch (e) {}
 
   var langButtons = document.querySelectorAll('[data-set-lang]');
+  var i18nText = Array.prototype.map.call(document.querySelectorAll('[data-i18n]'), function (el) {
+    return { el: el, key: el.getAttribute('data-i18n'), en: el.innerHTML };
+  });
+  var i18nAttrs = [];
+  ['alt', 'aria-label', 'title', 'placeholder'].forEach(function (attr) {
+    document.querySelectorAll('[data-i18n-' + attr + ']').forEach(function (el) {
+      i18nAttrs.push({ el: el, attr: attr, key: el.getAttribute('data-i18n-' + attr), en: el.getAttribute(attr) || '' });
+    });
+  });
   var langListeners = [];
 
   function applyLang(lang, persist) {
@@ -85,20 +94,17 @@ document.addEventListener('DOMContentLoaded', function () {
       try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
     }
 
-    // Optional attribute-based translations: data-en="..." data-id="..."
-    document.querySelectorAll('[data-en][data-id]').forEach(function (el) {
-      var text = el.getAttribute('data-' + lang);
-      if (text !== null) el.textContent = text;
+    // Dictionary translations (i18n.js). English is the HTML itself, captured at load.
+    var dict = (window.I18N && window.I18N[lang]) || null;
+    i18nText.forEach(function (item) {
+      var v = dict && Object.prototype.hasOwnProperty.call(dict, item.key) ? dict[item.key] : null;
+      item.el.innerHTML = v !== null ? v : item.en;
     });
-    // Optional translated placeholders / aria-labels
-    document.querySelectorAll('[data-placeholder-en]').forEach(function (el) {
-      var v = el.getAttribute('data-placeholder-' + lang);
-      if (v !== null) el.setAttribute('placeholder', v);
+    i18nAttrs.forEach(function (item) {
+      var v = dict && Object.prototype.hasOwnProperty.call(dict, item.key) ? dict[item.key] : null;
+      item.el.setAttribute(item.attr, v !== null ? v : item.en);
     });
-    document.querySelectorAll('[data-aria-en]').forEach(function (el) {
-      var v = el.getAttribute('data-aria-' + lang);
-      if (v !== null) el.setAttribute('aria-label', v);
-    });
+    root.classList.add('i18n-ready');
 
     langButtons.forEach(function (btn) {
       var active = btn.getAttribute('data-set-lang') === lang;
@@ -283,11 +289,6 @@ document.addEventListener('DOMContentLoaded', function () {
     var caption = '';
     if (figcap) {
       var clone = figcap.cloneNode(true);
-      clone.querySelectorAll('[data-lang-content]').forEach(function (span) {
-        if (span.getAttribute('data-lang-content') !== currentLang) {
-          span.remove();
-        }
-      });
       var strongEl = clone.querySelector('strong');
       var titleText = strongEl ? strongEl.textContent.trim() : '';
       if (strongEl) strongEl.remove();
@@ -434,6 +435,23 @@ document.addEventListener('DOMContentLoaded', function () {
     revealElements.forEach(function (el) { revealObserver.observe(el); });
   } else {
     revealElements.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- 6c. Project chapters: swap the sticky screenshot ---------- */
+  var chaptersRoot = document.querySelector('[data-chapters]');
+  if (chaptersRoot && 'IntersectionObserver' in window) {
+    var chapterSteps = chaptersRoot.querySelectorAll('.chapter');
+    var chapterShots = chaptersRoot.querySelectorAll('.chapters-shot');
+    var setChapter = function (idx) {
+      chapterSteps.forEach(function (el) { el.classList.toggle('is-on', el.getAttribute('data-chapter') === idx); });
+      chapterShots.forEach(function (el) { el.classList.toggle('is-on', el.getAttribute('data-chapter') === idx); });
+    };
+    var chapterObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) setChapter(entry.target.getAttribute('data-chapter'));
+      });
+    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+    chapterSteps.forEach(function (el) { chapterObserver.observe(el); });
   }
 
   /* ---------- 7. Separate Filters (Gallery & Skills) ---------- */

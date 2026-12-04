@@ -12,8 +12,17 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Imam Safi'i — Senior Backend Engineer &amp; AI Engineer" />
   <meta property="og:description" content="10+ years building high-performance systems: e-commerce, ERP/SAP, fintech, government. Go microservices, Clean Architecture, RAG &amp; LLM." />
-  <meta property="og:image" content="assets/images/XMS%20-%20Voila/Screenshot%202026-07-29%20at%2012.06.11.png" />
+  <meta property="og:url" content="https://mwimam.github.io/" />
+  <meta property="og:image" content="https://mwimam.github.io/assets/images/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Catalyst (XMS) multi-tenant backoffice product database built by Imam Safi'i" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://mwimam.github.io/assets/images/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="The Catalyst (XMS) multi-tenant backoffice product database built by Imam Safi'i" />
+
+  <link rel="canonical" href="https://mwimam.github.io/" />
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="Imam Safi'i — profile in Markdown (llms.txt)" />
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310b981'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='30' fill='%230b0f17'%3Ei.%3C/text%3E%3C/svg%3E" />
 
@@ -33,6 +42,8 @@
           root.setAttribute('data-lang', lang);
           root.setAttribute('lang', lang);
         }
+        // Indonesian text is applied by script.js; never keep the page hidden for long.
+        setTimeout(function () { root.classList.add('i18n-ready'); }, 1500);
       } catch (e) {}
     })();
   </script>
@@ -47,19 +58,25 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Imam Safi'i",
+    "url": "https://mwimam.github.io/",
     "jobTitle": "Senior Backend Engineer",
+    "description": "Senior Backend Engineer with 10+ years building high-performance systems across e-commerce, retail POS, enterprise ERP/SAP, fintech banking, and government platforms. Go microservices, Clean Architecture, and AI Engineering (RAG, LLM).",
     "email": "mailto:imamsyafiisatu@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Surabaya", "addressCountry": "ID" },
-    "alumniOf": "Universitas Dinamika (STIKOM Surabaya)",
+    "telephone": "+62 812-3250-5657",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Dinamika (STIKOM Surabaya)" },
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "B.Sc. Information Systems", "credentialCategory": "degree" },
+      { "@type": "EducationalOccupationalCredential", "name": "Oracle Database 11g OCA (Administrator Certified Associate)", "credentialCategory": "certification" }
+    ],
     "sameAs": ["https://github.com/mwimam", "https://www.linkedin.com/in/imamsyafii05"],
-    "knowsAbout": ["Go", "PHP", "Laravel", "Microservices", "Clean Architecture", "GraphQL", "gRPC", "RAG", "LLM"]
+    "knowsAbout": ["Go", "PHP", "Laravel", "Microservices", "Clean Architecture", "GraphQL", "gRPC", "REST API", "Multi-tenant SaaS", "Event-driven Systems", "RBAC", "PostgreSQL", "SAP FICO", "RAG", "LLM"]
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">
-    <span data-lang-content="en">Skip to content</span>
-    <span data-lang-content="id">Lewati ke konten</span>
+    <span data-i18n="skip.1">Skip to content</span>
   </a>
 
   <!-- SVG icon sprite -->
@@ -88,13 +105,14 @@
       </a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#about"><span data-lang-content="en">About</span><span data-lang-content="id">Tentang</span></a></li>
-        <li><a href="#experience"><span data-lang-content="en">Experience</span><span data-lang-content="id">Pengalaman</span></a></li>
-        <li><a href="#impact"><span data-lang-content="en">Impact</span><span data-lang-content="id">Dampak</span></a></li>
-        <li><a href="#domains"><span data-lang-content="en">Domains</span><span data-lang-content="id">Domain</span></a></li>
-        <li><a href="#portfolio"><span data-lang-content="en">Portfolio</span><span data-lang-content="id">Portofolio</span></a></li>
-        <li><a href="#skills"><span data-lang-content="en">Skills</span><span data-lang-content="id">Keahlian</span></a></li>
-        <li><a href="#contact"><span data-lang-content="en">Contact</span><span data-lang-content="id">Kontak</span></a></li>
+        <li><a href="#about"><span data-i18n="nav.1">About</span></a></li>
+        <li><a href="#experience"><span data-i18n="nav.2">Experience</span></a></li>
+        <li><a href="#impact"><span data-i18n="nav.3">Impact</span></a></li>
+        <li><a href="#projects"><span data-i18n="nav.4">Projects</span></a></li>
+        <li><a href="#domains"><span data-i18n="nav.5">Domains</span></a></li>
+        <li><a href="#portfolio"><span data-i18n="nav.6">Portfolio</span></a></li>
+        <li><a href="#skills"><span data-i18n="nav.7">Skills</span></a></li>
+        <li><a href="#contact"><span data-i18n="nav.8">Contact</span></a></li>
       </ul>
 
       <div class="nav-actions">
@@ -127,12 +145,11 @@
         <div class="hero-content reveal">
           <p class="status-pill">
             <span class="pulse"></span>
-            <span data-lang-content="en">Open to work — Remote</span>
-            <span data-lang-content="id">Terbuka untuk kerja — Remote</span>
+            <span data-i18n="hero.1">Open to work — Remote</span>
           </p>
 
           <p class="hero-hello mono">
-            <span data-lang-content="en">Hi, I'm</span><span data-lang-content="id">Halo, saya</span>
+            <span data-i18n="hero.2">Hi, I'm</span>
           </p>
           <h1 class="hero-name">Imam Safi'i</h1>
           <p class="hero-role mono" aria-live="polite">
@@ -141,26 +158,24 @@
           </p>
 
           <p class="hero-lead">
-            <span data-lang-content="en">I design and ship high-performance backends — Go microservices, multi-tenant platforms, payment &amp; banking integrations — for e-commerce, enterprise ERP/SAP, fintech, and government. Now building with RAG &amp; LLMs.</span>
-            <span data-lang-content="id">Saya merancang dan membangun backend berperforma tinggi — microservices Go, platform multi-tenant, integrasi payment &amp; perbankan — untuk e-commerce, enterprise ERP/SAP, fintech, dan pemerintahan. Kini membangun dengan RAG &amp; LLM.</span>
+            <span data-i18n="hero.3">I design and ship high-performance backends — Go microservices, multi-tenant platforms, payment &amp; banking integrations — for e-commerce, enterprise ERP/SAP, fintech, and government. Now building with RAG &amp; LLMs.</span>
           </p>
 
           <p class="hero-location">
             <svg class="icon"><use href="#i-pin"/></svg>
             Jakarta / Surabaya, Indonesia
             <span class="sep">|</span>
-            <span data-lang-content="en">Open for remote</span>
-            <span data-lang-content="id">Terbuka untuk remote</span>
+            <span data-i18n="hero.4">Open for remote</span>
           </p>
 
           <div class="hero-cta">
             <a href="#contact" class="btn btn-primary">
-              <span data-lang-content="en">Get In Touch</span><span data-lang-content="id">Hubungi Saya</span>
+              <span data-i18n="hero.5">Get In Touch</span>
               <svg class="icon"><use href="#i-arrow"/></svg>
             </a>
             <a href="assets/cv/CV_Imam_Safii_EN.pdf" class="btn btn-ghost" download>
               <svg class="icon"><use href="#i-download"/></svg>
-              <span data-lang-content="en">Download CV</span><span data-lang-content="id">Unduh CV</span>
+              <span data-i18n="hero.6">Download CV</span>
             </a>
           </div>
 
@@ -187,10 +202,10 @@
   Remote     <span class="t-type">bool</span>     <span class="t-key">true</span>
 }</code></pre>
           <div class="hero-stats">
-            <div class="stat"><strong data-count="10">10</strong><span>+</span><small><span data-lang-content="en">Years building</span><span data-lang-content="id">Tahun pengalaman</span></small></div>
-            <div class="stat"><strong data-count="7">7</strong><span>+</span><small><span data-lang-content="en">Go microservices</span><span data-lang-content="id">Microservices Go</span></small></div>
-            <div class="stat"><strong data-count="5">5</strong><small><span data-lang-content="en">Bank H2H integrations</span><span data-lang-content="id">Integrasi H2H bank</span></small></div>
-            <div class="stat"><strong data-count="99">99</strong><span>%</span><small><span data-lang-content="en">Report success rate</span><span data-lang-content="id">Report success rate</span></small></div>
+            <div class="stat"><strong data-count="10">10</strong><span>+</span><small><span data-i18n="hero.7">Years building</span></small></div>
+            <div class="stat"><strong data-count="7">7</strong><span>+</span><small><span data-i18n="hero.8">Go microservices</span></small></div>
+            <div class="stat"><strong data-count="5">5</strong><small><span data-i18n="hero.9">Bank H2H integrations</span></small></div>
+            <div class="stat"><strong data-count="99">99</strong><span>%</span><small><span data-i18n="hero.10">Report success rate</span></small></div>
           </div>
         </aside>
       </div>
@@ -202,49 +217,45 @@
     <section class="section" id="about">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow mono">01. <span data-lang-content="en">about</span><span data-lang-content="id">tentang</span></p>
+          <p class="eyebrow mono">01. <span data-i18n="about.1">about</span></p>
           <h2>
-            <span data-lang-content="en">Professional Summary</span>
-            <span data-lang-content="id">Profil Profesional</span>
+            <span data-i18n="about.2">Professional Summary</span>
           </h2>
         </header>
 
         <div class="about-grid">
           <div class="about-text reveal">
             <p class="lead">
-              <span data-lang-content="en">Software Engineer with <strong>10+ years</strong> of experience building high-performance systems and robust database architectures across <strong>e-commerce, retail POS, enterprise ERP/SAP, fintech banking, and government platforms</strong>.</span>
-              <span data-lang-content="id">Software Engineer dengan <strong>10+ tahun</strong> pengalaman membangun sistem berperforma tinggi dan arsitektur database yang robust di bidang <strong>e-commerce, retail POS, enterprise ERP/SAP, fintech perbankan, dan platform pemerintahan</strong>.</span>
+              <span data-i18n="about.3">Software Engineer with <strong>10+ years</strong> of experience building high-performance systems and robust database architectures across <strong>e-commerce, retail POS, enterprise ERP/SAP, fintech banking, and government platforms</strong>.</span>
             </p>
             <p>
-              <span data-lang-content="en">From scaling Indonesia's leading e-commerce platforms (Jamtangan.com, Voila.id) to digitalizing the national HR platform at Komdigi and integrating multi-vendor systems (SAP, Ramco, Falcon) at ABM Investama — I've delivered microservices with Clean Architecture, GraphQL, REST, gRPC, multi-tenant SaaS, and event-driven systems.</span>
-              <span data-lang-content="id">Dari scaling platform e-commerce terdepan di Indonesia (Jamtangan.com, Voila.id) hingga digitalisasi platform SDM nasional di Komdigi dan integrasi sistem multi-vendor (SAP, Ramco, Falcon) di ABM Investama — saya telah membangun microservices dengan Clean Architecture, GraphQL, REST, gRPC, multi-tenant SaaS, dan event-driven systems.</span>
+              <span data-i18n="about.4">From scaling Indonesia's leading e-commerce platforms (Jamtangan.com, Voila.id) to digitalizing the national HR platform at Komdigi and integrating multi-vendor systems (SAP, Ramco, Falcon) at ABM Investama — I've delivered microservices with Clean Architecture, GraphQL, REST, gRPC, multi-tenant SaaS, and event-driven systems.</span>
             </p>
             <p>
-              <span data-lang-content="en">Experienced in system integration, RBAC, and security hardening. Currently expanding into <strong>AI Engineering</strong> with hands-on RAG, LLM integration, and prompt engineering projects. Open to international remote opportunities.</span>
-              <span data-lang-content="id">Berpengalaman dalam system integration, RBAC, dan security hardening. Saat ini berkembang ke <strong>AI Engineering</strong> dengan proyek hands-on RAG, integrasi LLM, dan prompt engineering. Terbuka untuk kesempatan remote internasional.</span>
+              <span data-i18n="about.5">Experienced in system integration, RBAC, and security hardening. Currently expanding into <strong>AI Engineering</strong> with hands-on RAG, LLM integration, and prompt engineering projects. Open to international remote opportunities.</span>
             </p>
           </div>
 
           <div class="about-cards">
             <article class="mini-card reveal">
               <span class="mini-icon">⚡</span>
-              <h3><span data-lang-content="en">Performance first</span><span data-lang-content="id">Performa utama</span></h3>
-              <p><span data-lang-content="en">Rebuilt a failing report pipeline from &gt;30 min to under 3s with 99% success rate.</span><span data-lang-content="id">Membangun ulang pipeline report dari &gt;30 menit menjadi di bawah 3 detik dengan success rate 99%.</span></p>
+              <h3><span data-i18n="about.6">Performance first</span></h3>
+              <p><span data-i18n="about.7">Rebuilt a failing report pipeline from &gt;30 min to under 3s with 99% success rate.</span></p>
             </article>
             <article class="mini-card reveal">
               <span class="mini-icon">🧩</span>
-              <h3><span data-lang-content="en">Clean Architecture</span><span data-lang-content="id">Clean Architecture</span></h3>
-              <p><span data-lang-content="en">7+ Go microservices with clear domain boundaries, adapters, and testable layers.</span><span data-lang-content="id">7+ microservices Go dengan batas domain jelas, adapter, dan layer yang mudah diuji.</span></p>
+              <h3><span data-i18n="about.8">Clean Architecture</span></h3>
+              <p><span data-i18n="about.9">7+ Go microservices with clear domain boundaries, adapters, and testable layers.</span></p>
             </article>
             <article class="mini-card reveal">
               <span class="mini-icon">🏦</span>
-              <h3><span data-lang-content="en">Money-grade integrations</span><span data-lang-content="id">Integrasi kelas finansial</span></h3>
-              <p><span data-lang-content="en">Payment gateways, bank H2H, MT940 reconciliation, and SAP journal sync.</span><span data-lang-content="id">Payment gateway, H2H bank, rekonsiliasi MT940, dan sinkronisasi jurnal SAP.</span></p>
+              <h3><span data-i18n="about.10">Money-grade integrations</span></h3>
+              <p><span data-i18n="about.11">Payment gateways, bank H2H, MT940 reconciliation, and SAP journal sync.</span></p>
             </article>
             <article class="mini-card reveal">
               <span class="mini-icon">🤖</span>
-              <h3><span data-lang-content="en">AI Engineering</span><span data-lang-content="id">AI Engineering</span></h3>
-              <p><span data-lang-content="en">RAG pipelines with FAISS, Gemini embeddings, and LLM-powered answers with sources.</span><span data-lang-content="id">Pipeline RAG dengan FAISS, Gemini embedding, dan jawaban LLM beserta sumbernya.</span></p>
+              <h3><span data-i18n="about.12">AI Engineering</span></h3>
+              <p><span data-i18n="about.13">RAG pipelines with FAISS, Gemini embeddings, and LLM-powered answers with sources.</span></p>
             </article>
           </div>
         </div>
@@ -255,10 +266,9 @@
     <section class="section section-alt" id="experience">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow mono">02. <span data-lang-content="en">experience</span><span data-lang-content="id">pengalaman</span></p>
+          <p class="eyebrow mono">02. <span data-i18n="experience.1">experience</span></p>
           <h2>
-            <span data-lang-content="en">Work Experience</span>
-            <span data-lang-content="id">Pengalaman Kerja</span>
+            <span data-i18n="experience.2">Work Experience</span>
           </h2>
         </header>
 
@@ -277,33 +287,33 @@
 
               <div class="tl-phases">
                 <div class="phase">
-                  <h4><span class="phase-tag">PHP</span> Jamtangan.com — <span data-lang-content="en">PHP Backend</span><span data-lang-content="id">Backend PHP</span> <span class="muted mono">2018–2021</span></h4>
+                  <h4><span class="phase-tag">PHP</span> Jamtangan.com — <span data-i18n="experience.3">PHP Backend</span> <span class="muted mono">2018–2021</span></h4>
                   <ul>
-                    <li><span data-lang-content="en">Built backend for mobile app &amp; web: homepage, search, cart, checkout, member, event, payment, and transaction history.</span><span data-lang-content="id">Membangun backend mobile app &amp; web: homepage, pencarian, keranjang, checkout, member, acara, pembayaran, dan riwayat transaksi.</span></li>
-                    <li><span data-lang-content="en">Integrated SPRINT &amp; DOKU payment gateways; added voucher payment, flash sale, and event sale.</span><span data-lang-content="id">Integrasi payment gateway SPRINT &amp; DOKU; menambah voucher payment, flash sale, dan event sale.</span></li>
-                    <li><span data-lang-content="en">Built inventory management (catalog, stock, purchasing, transfer, returns, omnichannel shipping) — significantly reducing out-of-stock incidents.</span><span data-lang-content="id">Membangun inventory management (katalog, stok, pembelian, transfer, retur, pengiriman omnichannel) — mengurangi insiden out-of-stock secara signifikan.</span></li>
+                    <li><span data-i18n="experience.4">Built backend for mobile app &amp; web: homepage, search, cart, checkout, member, event, payment, and transaction history.</span></li>
+                    <li><span data-i18n="experience.5">Integrated SPRINT &amp; DOKU payment gateways; added voucher payment, flash sale, and event sale.</span></li>
+                    <li><span data-i18n="experience.6">Built inventory management (catalog, stock, purchasing, transfer, returns, omnichannel shipping) — significantly reducing out-of-stock incidents.</span></li>
                   </ul>
                 </div>
                 <div class="phase">
-                  <h4><span class="phase-tag go">Go</span> Jamtangan.com — <span data-lang-content="en">Go Backend Redesign</span><span data-lang-content="id">Redesain Backend Go</span> <span class="muted mono">2021–2022</span></h4>
+                  <h4><span class="phase-tag go">Go</span> Jamtangan.com — <span data-i18n="experience.7">Go Backend Redesign</span> <span class="muted mono">2021–2022</span></h4>
                   <ul>
-                    <li><span data-lang-content="en">Led the Go rewrite of homepage, search, cart, checkout, member, campaign, payment, and transaction history.</span><span data-lang-content="id">Memimpin rewrite ke Go untuk homepage, pencarian, keranjang, checkout, member, campaign, pembayaran, dan riwayat transaksi.</span></li>
-                    <li><span data-lang-content="en">Re-integrated shipping (JNE, J&amp;T, SiCepat, SAP Express, GoSend, Grab) and payments (SPRINT, DOKU, Midtrans, BCA, BNI).</span><span data-lang-content="id">Re-integrasi pengiriman (JNE, J&amp;T, SiCepat, SAP Express, GoSend, Grab) dan pembayaran (SPRINT, DOKU, Midtrans, BCA, BNI).</span></li>
+                    <li><span data-i18n="experience.8">Led the Go rewrite of homepage, search, cart, checkout, member, campaign, payment, and transaction history.</span></li>
+                    <li><span data-i18n="experience.9">Re-integrated shipping (JNE, J&amp;T, SiCepat, SAP Express, GoSend, Grab) and payments (SPRINT, DOKU, Midtrans, BCA, BNI).</span></li>
                   </ul>
                 </div>
                 <div class="phase">
-                  <h4><span class="phase-tag go">Go</span> Voila.id — <span data-lang-content="en">Reseller &amp; Retail Platform</span><span data-lang-content="id">Platform Reseller &amp; Retail</span> <span class="muted mono">2023–2025</span></h4>
+                  <h4><span class="phase-tag go">Go</span> Voila.id — <span data-i18n="experience.10">Reseller &amp; Retail Platform</span> <span class="muted mono">2023–2025</span></h4>
                   <ul>
-                    <li><span data-lang-content="en">Built reseller promotion point system and integrated it with the Voila core system.</span><span data-lang-content="id">Membangun promotion point system reseller dan mengintegrasikannya dengan sistem utama Voila.</span></li>
-                    <li><span data-lang-content="en">Built Voila marketplace: seller registration, listing, fulfillment, and sales reimbursement.</span><span data-lang-content="id">Membangun Voila marketplace: registrasi seller, listing produk, fulfillment, dan reimbursement penjualan.</span></li>
-                    <li><span data-lang-content="en">Maintained Voucher API, Account API, and GraphQL subgraphs for XMS.</span><span data-lang-content="id">Menangani Voucher API, Account API, dan GraphQL subgraph untuk XMS.</span></li>
+                    <li><span data-i18n="experience.11">Built reseller promotion point system and integrated it with the Voila core system.</span></li>
+                    <li><span data-i18n="experience.12">Built Voila marketplace: seller registration, listing, fulfillment, and sales reimbursement.</span></li>
+                    <li><span data-i18n="experience.13">Maintained Voucher API, Account API, and GraphQL subgraphs for XMS.</span></li>
                   </ul>
                 </div>
                 <div class="phase">
-                  <h4><span class="phase-tag go">Go</span> Catalyst — <span data-lang-content="en">Multi-Tenant Unified System</span><span data-lang-content="id">Sistem Multi-Tenant Terpadu</span> <span class="muted mono">2025–2026</span></h4>
+                  <h4><span class="phase-tag go">Go</span> Catalyst — <span data-i18n="experience.14">Multi-Tenant Unified System</span> <span class="muted mono">2025–2026</span></h4>
                   <ul>
-                    <li><span data-lang-content="en">Built multi-tenant Catalyst merging Voila &amp; Jamtangan.com, focused on the adapter layer bridging legacy systems.</span><span data-lang-content="id">Membangun Catalyst multi-tenant (merge Voila &amp; Jamtangan.com), fokus pada adapter layer penghubung legacy system.</span></li>
-                    <li><span data-lang-content="en">Developed 7+ Go microservices — Inventory, Order, Fulfillment, Payment, Logistic, Asset, UAM — plus complaint, resolution &amp; return management.</span><span data-lang-content="id">Mengembangkan 7+ microservices Go — Inventory, Order, Fulfillment, Payment, Logistic, Asset, UAM — serta complaint, resolution &amp; return management.</span></li>
+                    <li><span data-i18n="experience.15">Built multi-tenant Catalyst merging Voila &amp; Jamtangan.com, focused on the adapter layer bridging legacy systems.</span></li>
+                    <li><span data-i18n="experience.16">Developed 7+ Go microservices — Inventory, Order, Fulfillment, Payment, Logistic, Asset, UAM — plus complaint, resolution &amp; return management.</span></li>
                   </ul>
                 </div>
               </div>
@@ -328,40 +338,40 @@
               <div class="project-list">
                 <div class="proj">
                   <h4>CRM Sales Visit Report <span class="muted">— PT Solusi Bangun Indonesia · 2021</span></h4>
-                  <p><span data-lang-content="en">Recreated a daily sales-visit report that frequently failed in production and took &gt;30 min.</span><span data-lang-content="id">Membangun ulang report sales visit harian yang sering gagal di production dan memakan &gt;30 menit.</span></p>
-                  <p class="result"><span data-lang-content="en">Result:</span><span data-lang-content="id">Hasil:</span> <strong>99% success · &lt;3s</strong> <span class="muted">· Go, MongoDB, PostgreSQL</span></p>
+                  <p><span data-i18n="experience.17">Recreated a daily sales-visit report that frequently failed in production and took &gt;30 min.</span></p>
+                  <p class="result"><span data-i18n="experience.18">Result:</span> <strong>99% success · &lt;3s</strong> <span class="muted">· Go, MongoDB, PostgreSQL</span></p>
                 </div>
                 <div class="proj">
                   <h4>POS Retail Web &amp; Apps <span class="muted">— PT Solusi Bangun Indonesia · 2021–2023</span></h4>
-                  <p><span data-lang-content="en">Backend for catalog, customer, sales, distributor, cart, order, payment, stock, voucher &amp; discount.</span><span data-lang-content="id">Backend untuk katalog, customer, sales, distributor, cart, order, payment, stok, voucher &amp; diskon.</span></p>
-                  <p class="result"><span data-lang-content="en">Result: deployed across all building-material stores in every region.</span><span data-lang-content="id">Hasil: digunakan di seluruh toko bangunan di semua wilayah regional.</span> <span class="muted">· Laravel, PostgreSQL</span></p>
+                  <p><span data-i18n="experience.19">Backend for catalog, customer, sales, distributor, cart, order, payment, stock, voucher &amp; discount.</span></p>
+                  <p class="result"><span data-i18n="experience.20">Result: deployed across all building-material stores in every region.</span> <span class="muted">· Laravel, PostgreSQL</span></p>
                 </div>
                 <div class="proj">
-                  <h4><span data-lang-content="en">Digital Reporting GHoPO</span><span data-lang-content="id">Digitalisasi Reporting GHoPO</span> <span class="muted">— Semen Indonesia · 2023</span></h4>
-                  <p><span data-lang-content="en">Vendor schedule management backend with import/export/validation for planning vs. realization, plus environmental document API.</span><span data-lang-content="id">Backend manajemen jadwal vendor dengan import/export/validasi planning vs. realisasi, serta API dokumen lingkungan.</span></p>
-                  <p class="result"><span data-lang-content="en">Result: centralized real-time plant operational data (production, maintenance, QC, SHE, TPM).</span><span data-lang-content="id">Hasil: sentralisasi data operasional pabrik real-time (produksi, maintenance, QC, SHE, TPM).</span></p>
+                  <h4><span data-i18n="experience.21">Digital Reporting GHoPO</span> <span class="muted">— Semen Indonesia · 2023</span></h4>
+                  <p><span data-i18n="experience.22">Vendor schedule management backend with import/export/validation for planning vs. realization, plus environmental document API.</span></p>
+                  <p class="result"><span data-i18n="experience.23">Result: centralized real-time plant operational data (production, maintenance, QC, SHE, TPM).</span></p>
                 </div>
                 <div class="proj">
                   <h4>System Management Software Maintenance <span class="muted">— PT ABM Investama Tbk · 2023</span></h4>
-                  <p><span data-lang-content="en">Multi-vendor sync: Falcon employee CSV via SFTP scheduler, Ramco journal migration, SAP journal submit/paid, SAP HCM reverse, FCM push.</span><span data-lang-content="id">Sinkronisasi multi-vendor: CSV employee Falcon via SFTP scheduler, migrasi jurnal Ramco, submit/paid jurnal SAP, SAP HCM reverse, push FCM.</span></p>
-                  <p class="result"><span data-lang-content="en">Result: Falcon ⇄ Ramco ⇄ SAP synced automatically.</span><span data-lang-content="id">Hasil: Falcon ⇄ Ramco ⇄ SAP tersinkron otomatis.</span></p>
+                  <p><span data-i18n="experience.24">Multi-vendor sync: Falcon employee CSV via SFTP scheduler, Ramco journal migration, SAP journal submit/paid, SAP HCM reverse, FCM push.</span></p>
+                  <p class="result"><span data-i18n="experience.25">Result: Falcon ⇄ Ramco ⇄ SAP synced automatically.</span></p>
                 </div>
                 <div class="proj">
-                  <h4><span data-lang-content="en">12RI/ICRI Application</span><span data-lang-content="id">Aplikasi 12RI/ICRI</span> <span class="muted">— Semen Indonesia Group · 2023</span></h4>
-                  <p><span data-lang-content="en">Lab testing &amp; research repository: SNI/ASTM templates, supervisor approval, LHU/SHU generation with watermark &amp; QR, document access control.</span><span data-lang-content="id">Manajemen pengujian lab &amp; repository riset: template SNI/ASTM, approval penyelia, generate LHU/SHU dengan watermark &amp; QR, kontrol akses dokumen.</span></p>
+                  <h4><span data-i18n="experience.26">12RI/ICRI Application</span> <span class="muted">— Semen Indonesia Group · 2023</span></h4>
+                  <p><span data-i18n="experience.27">Lab testing &amp; research repository: SNI/ASTM templates, supervisor approval, LHU/SHU generation with watermark &amp; QR, document access control.</span></p>
                 </div>
                 <div class="proj">
-                  <h4><span data-lang-content="en">National Digital HR Platform</span><span data-lang-content="id">Platform SDM Digital Nasional</span> <span class="muted">— Komdigi · 2023–2026</span></h4>
-                  <p><span data-lang-content="en">Built Occupation Map, Occupation, SKKNI, Media Release &amp; Event modules; later RBAC and security hardening.</span><span data-lang-content="id">Membangun modul Peta Okupasi, Okupasi, SKKNI, Rilis Media &amp; Agenda; lalu RBAC dan security hardening.</span></p>
-                  <p class="result"><span data-lang-content="en">Result: reference standard for national digital HR competencies; fewer vulnerability incidents.</span><span data-lang-content="id">Hasil: rujukan standar kompetensi SDM digital nasional; insiden vulnerability menurun.</span></p>
+                  <h4><span data-i18n="experience.28">National Digital HR Platform</span> <span class="muted">— Komdigi · 2023–2026</span></h4>
+                  <p><span data-i18n="experience.29">Built Occupation Map, Occupation, SKKNI, Media Release &amp; Event modules; later RBAC and security hardening.</span></p>
+                  <p class="result"><span data-i18n="experience.30">Result: reference standard for national digital HR competencies; fewer vulnerability incidents.</span></p>
                 </div>
                 <div class="proj">
                   <h4>Insurance Management System <span class="muted">— PT ABM Investama Tbk · 2026</span></h4>
-                  <p><span data-lang-content="en">Master data, New Policy &amp; Renewal modules automating the insurance coverage lifecycle end-to-end.</span><span data-lang-content="id">Master data, modul New Policy &amp; Renewal yang mengautomasi siklus pertanggungan asuransi end-to-end.</span></p>
+                  <p><span data-i18n="experience.31">Master data, New Policy &amp; Renewal modules automating the insurance coverage lifecycle end-to-end.</span></p>
                 </div>
                 <div class="proj">
                   <h4>e-Budget <span class="muted">— PTPN IV · 2023</span></h4>
-                  <p><span data-lang-content="en">Bug fixing on the e-budget system (CodeIgniter).</span><span data-lang-content="id">Perbaikan issue pada sistem e-budget (CodeIgniter).</span></p>
+                  <p><span data-i18n="experience.32">Bug fixing on the e-budget system (CodeIgniter).</span></p>
                 </div>
               </div>
               <ul class="tags">
@@ -382,10 +392,10 @@
                 <span class="tl-date mono">2017 — 2018</span>
               </header>
               <ul class="bullets">
-                <li><span data-lang-content="en">Developed Host-to-Host (H2H) integration with 5 major banks (Mandiri, BNI, BRI, BCA, Nagari) for distributor finance &amp; payments.</span><span data-lang-content="id">Mengembangkan integrasi Host-to-Host (H2H) dengan 5 bank besar (Mandiri, BNI, BRI, BCA, Nagari) untuk finance distributor &amp; pembayaran.</span></li>
-                <li><span data-lang-content="en">Built MT940 auto-reconciliation for bank statement matching.</span><span data-lang-content="id">Membangun auto-reconciliation MT940 untuk matching bank statement.</span></li>
-                <li><span data-lang-content="en">Built plant notification system computing MTBF &amp; MTTR, significantly reducing machine idle time.</span><span data-lang-content="id">Membangun sistem notifikasi plant untuk kalkulasi MTBF &amp; MTTR, mengurangi machine idle time secara signifikan.</span></li>
-                <li><span data-lang-content="en">Telegram bot for workcenter notifications, GIS-mapped asset management, real-time BOD dashboard, E-Service app, and E-Parking for GMF AeroAsia.</span><span data-lang-content="id">Telegram bot notifikasi workcenter, asset management berbasis GIS, BOD dashboard real-time, aplikasi E-Service, dan E-Parking untuk GMF AeroAsia.</span></li>
+                <li><span data-i18n="experience.33">Developed Host-to-Host (H2H) integration with 5 major banks (Mandiri, BNI, BRI, BCA, Nagari) for distributor finance &amp; payments.</span></li>
+                <li><span data-i18n="experience.34">Built MT940 auto-reconciliation for bank statement matching.</span></li>
+                <li><span data-i18n="experience.35">Built plant notification system computing MTBF &amp; MTTR, significantly reducing machine idle time.</span></li>
+                <li><span data-i18n="experience.36">Telegram bot for workcenter notifications, GIS-mapped asset management, real-time BOD dashboard, E-Service app, and E-Parking for GMF AeroAsia.</span></li>
               </ul>
               <ul class="tags"><li>PHP</li><li>CodeIgniter</li><li>Oracle</li><li>H2H Banking</li><li>MT940</li><li>GIS</li></ul>
             </article>
@@ -397,27 +407,27 @@
             <article class="tl-card">
               <header class="tl-head">
                 <div>
-                  <h3><span data-lang-content="en">Previous &amp; Freelance</span><span data-lang-content="id">Sebelumnya &amp; Freelance</span></h3>
-                  <p class="tl-company"><span data-lang-content="en">Self-employed &amp; early career</span><span data-lang-content="id">Mandiri &amp; awal karier</span></p>
+                  <h3><span data-i18n="experience.37">Previous &amp; Freelance</span></h3>
+                  <p class="tl-company"><span data-i18n="experience.38">Self-employed &amp; early career</span></p>
                 </div>
                 <span class="tl-date mono">2012 — 2018</span>
               </header>
               <div class="mini-grid">
                 <div>
                   <h4>Freelance Developer <span class="muted mono">2016–2018</span></h4>
-                  <p><span data-lang-content="en">4+ web &amp; desktop projects: Inventory Monitoring (PTPN XII), Student Admissions (Intersky), Yamaha Repair Shop, Mustahiq Aid Distribution with SMART method (Baznas Samarinda).</span><span data-lang-content="id">4+ proyek web &amp; desktop: Monitoring Persediaan (PTPN XII), Penerimaan Siswa (Intersky), Bengkel Yamaha, Bantuan Mustahiq Metode SMART (Baznas Samarinda).</span></p>
+                  <p><span data-i18n="experience.39">4+ web &amp; desktop projects: Inventory Monitoring (PTPN XII), Student Admissions (Intersky), Yamaha Repair Shop, Mustahiq Aid Distribution with SMART method (Baznas Samarinda).</span></p>
                 </div>
                 <div>
-                  <h4><span data-lang-content="en">Final Project — Official Travel IS</span><span data-lang-content="id">Tugas Akhir — SI Perjalanan Dinas</span> <span class="muted mono">2016</span></h4>
-                  <p><span data-lang-content="en">Travel management information system for PT Perkebunan Nusantara XII (CodeIgniter, MySQL).</span><span data-lang-content="id">Sistem informasi manajemen perjalanan dinas untuk PT Perkebunan Nusantara XII (CodeIgniter, MySQL).</span></p>
+                  <h4><span data-i18n="experience.40">Final Project — Official Travel IS</span> <span class="muted mono">2016</span></h4>
+                  <p><span data-i18n="experience.41">Travel management information system for PT Perkebunan Nusantara XII (CodeIgniter, MySQL).</span></p>
                 </div>
                 <div>
                   <h4>Desktop Developer <span class="muted mono">2015</span></h4>
-                  <p><span data-lang-content="en">Employee promotion eligibility app for PT Layindo Surya Gemilang (VB.NET).</span><span data-lang-content="id">Aplikasi kelayakan promosi karyawan untuk PT Layindo Surya Gemilang (VB.NET).</span></p>
+                  <p><span data-i18n="experience.42">Employee promotion eligibility app for PT Layindo Surya Gemilang (VB.NET).</span></p>
                 </div>
                 <div>
-                  <h4><span data-lang-content="en">Lab Assistant</span><span data-lang-content="id">Asisten Laboratorium</span> <span class="muted mono">2012–2013</span></h4>
-                  <p><span data-lang-content="en">Taught Java programming and MS SQL Server at STIKOM Surabaya.</span><span data-lang-content="id">Mengajar pemrograman Java dan MS SQL Server di STIKOM Surabaya.</span></p>
+                  <h4><span data-i18n="experience.43">Lab Assistant</span> <span class="muted mono">2012–2013</span></h4>
+                  <p><span data-i18n="experience.44">Taught Java programming and MS SQL Server at STIKOM Surabaya.</span></p>
                 </div>
               </div>
             </article>
@@ -430,18 +440,17 @@
     <section class="section" id="impact">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow mono">03. <span data-lang-content="en">impact</span><span data-lang-content="id">dampak</span></p>
+          <p class="eyebrow mono">03. <span data-i18n="impact.1">impact</span></p>
           <h2>
-            <span data-lang-content="en">Impact &amp; Key Architecture Contributions</span>
-            <span data-lang-content="id">Dampak &amp; Kontribusi Arsitektur Utama</span>
+            <span data-i18n="impact.2">Impact &amp; Key Architecture Contributions</span>
           </h2>
         </header>
 
         <div class="impact-grid">
           <article class="impact-card featured reveal">
             <span class="impact-num mono">01</span>
-            <h3><span data-lang-content="en">Architecture Transformation</span><span data-lang-content="id">Transformasi Arsitektur</span></h3>
-            <p><span data-lang-content="en">Led the migration of Jamtangan.com from a PHP monolith to Go microservices with Clean Architecture — rebuilding search, cart, checkout, payment, and member domains with clear boundaries.</span><span data-lang-content="id">Memimpin migrasi Jamtangan.com dari monolith PHP ke microservices Go dengan Clean Architecture — membangun ulang domain search, cart, checkout, payment, dan member dengan batas yang jelas.</span></p>
+            <h3><span data-i18n="impact.3">Architecture Transformation</span></h3>
+            <p><span data-i18n="impact.4">Led the migration of Jamtangan.com from a PHP monolith to Go microservices with Clean Architecture — rebuilding search, cart, checkout, payment, and member domains with clear boundaries.</span></p>
             <div class="flow mono" aria-hidden="true">
               <span>PHP Monolith</span><svg class="icon"><use href="#i-arrow"/></svg><span class="hl">Go Microservices</span>
             </div>
@@ -450,31 +459,74 @@
 
           <article class="impact-card reveal">
             <span class="impact-num mono">02</span>
-            <h3><span data-lang-content="en">Catalyst Multi-Tenant Platform</span><span data-lang-content="id">Platform Multi-Tenant Catalyst</span></h3>
-            <p><span data-lang-content="en">Unified Voila &amp; Jamtangan.com into one multi-tenant system, with a legacy adapter layer that let old and new systems coexist during migration.</span><span data-lang-content="id">Menyatukan Voila &amp; Jamtangan.com dalam satu sistem multi-tenant, dengan legacy adapter layer agar sistem lama dan baru bisa berjalan bersamaan selama migrasi.</span></p>
+            <h3><span data-i18n="impact.5">Catalyst Multi-Tenant Platform</span></h3>
+            <p><span data-i18n="impact.6">Unified Voila &amp; Jamtangan.com into one multi-tenant system, with a legacy adapter layer that let old and new systems coexist during migration.</span></p>
             <ul class="tags"><li>Multi-tenant</li><li>Adapter Pattern</li><li>7+ services</li></ul>
           </article>
 
           <article class="impact-card reveal">
             <span class="impact-num mono">03</span>
-            <h3><span data-lang-content="en">Payment &amp; Banking Integrations</span><span data-lang-content="id">Integrasi Payment &amp; Perbankan</span></h3>
-            <p><span data-lang-content="en">Midtrans, DOKU, SPRINT, BCA, BNI payment gateways plus Host-to-Host with 5 state &amp; national banks and MT940 auto-reconciliation.</span><span data-lang-content="id">Payment gateway Midtrans, DOKU, SPRINT, BCA, BNI serta Host-to-Host dengan 5 bank BUMN &amp; nasional dan auto-reconciliation MT940.</span></p>
+            <h3><span data-i18n="impact.7">Payment &amp; Banking Integrations</span></h3>
+            <p><span data-i18n="impact.8">Midtrans, DOKU, SPRINT, BCA, BNI payment gateways plus Host-to-Host with 5 state &amp; national banks and MT940 auto-reconciliation.</span></p>
             <ul class="tags"><li>Midtrans</li><li>DOKU</li><li>SPRINT</li><li>H2H</li><li>MT940</li></ul>
           </article>
 
           <article class="impact-card reveal">
             <span class="impact-num mono">04</span>
-            <h3><span data-lang-content="en">Multi-Vendor Enterprise Sync</span><span data-lang-content="id">Sinkronisasi Enterprise Multi-Vendor</span></h3>
-            <p><span data-lang-content="en">Automated data flows between SAP FICO, Ramco, and Falcon via SFTP schedulers — journal migration, submit/paid, and HCM reverse.</span><span data-lang-content="id">Otomatisasi aliran data antara SAP FICO, Ramco, dan Falcon via SFTP scheduler — migrasi jurnal, submit/paid, dan HCM reverse.</span></p>
+            <h3><span data-i18n="impact.9">Multi-Vendor Enterprise Sync</span></h3>
+            <p><span data-i18n="impact.10">Automated data flows between SAP FICO, Ramco, and Falcon via SFTP schedulers — journal migration, submit/paid, and HCM reverse.</span></p>
             <ul class="tags"><li>SAP FICO</li><li>Ramco</li><li>Falcon</li><li>SFTP</li></ul>
           </article>
 
           <article class="impact-card reveal">
             <span class="impact-num mono">05</span>
-            <h3><span data-lang-content="en">National Digital HR Platform</span><span data-lang-content="id">Platform SDM Digital Nasional</span></h3>
-            <p><span data-lang-content="en">Komdigi's SKKNI &amp; Occupation Map modules now serve as the national reference for digital HR competencies — hardened with RBAC and security fixes.</span><span data-lang-content="id">Modul SKKNI &amp; Peta Okupasi Komdigi kini menjadi rujukan nasional kompetensi SDM digital — diperkuat dengan RBAC dan perbaikan keamanan.</span></p>
+            <h3><span data-i18n="impact.11">National Digital HR Platform</span></h3>
+            <p><span data-i18n="impact.12">Komdigi's SKKNI &amp; Occupation Map modules now serve as the national reference for digital HR competencies — hardened with RBAC and security fixes.</span></p>
             <ul class="tags"><li>Laravel</li><li>React</li><li>RBAC</li><li>Security</li></ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (highlights) ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow mono">04. <span data-i18n="projects.1">projects</span></p>
+          <h2>
+            <span data-i18n="projects.2">Three backend platforms I built</span>
+          </h2>
+        </header>
+
+        <div class="chapters" data-chapters>
+          <ol class="chapters-list">
+          <li class="chapter is-on" data-chapter="0">
+            <p class="chapter-meta mono"><span class="chapter-num">01</span> 2021–2022</p>
+            <h3><span data-i18n="projects.3">Jamtangan.com: PHP to Go</span></h3>
+            <p><span data-i18n="projects.4">I redesigned the PHP backend as Go services. Shipping runs on JNE, J&amp;T, SiCepat, GoSend and Grab; payments on Midtrans, DOKU, BCA and BNI.</span></p>
+            <ul class="tags"><li>Go</li><li>Clean Architecture</li><li>GraphQL</li><li>gRPC</li></ul>
+            <figure class="chapter-shot"><img src="assets/images/highlights/jamtangan-storefront.jpg" srcset="assets/images/highlights/jamtangan-storefront-900.jpg 900w, assets/images/highlights/jamtangan-storefront.jpg 1800w" sizes="(max-width: 768px) calc(100vw - 2.5rem), 1px" width="1800" height="1021" alt="The Jamtangan.com storefront home page" data-i18n-alt="projects.5" loading="lazy" decoding="async" /></figure>
+          </li>
+          <li class="chapter" data-chapter="1">
+            <p class="chapter-meta mono"><span class="chapter-num">02</span> 2025–2026</p>
+            <h3><span data-i18n="projects.6">Catalyst: one platform, many brands</span></h3>
+            <p><span data-i18n="projects.7">A multi-tenant platform that unified Voila and Jamtangan.com on 7+ Go microservices: inventory, order, fulfillment, payment, logistic, asset and user access.</span></p>
+            <ul class="tags"><li>Go</li><li>Multi-tenant</li><li>Adapter Pattern</li><li>7+ services</li></ul>
+            <figure class="chapter-shot"><img src="assets/images/highlights/xms-switcher.jpg" srcset="assets/images/highlights/xms-switcher-900.jpg 900w, assets/images/highlights/xms-switcher.jpg 1800w" sizes="(max-width: 768px) calc(100vw - 2.5rem), 1px" width="1800" height="1025" alt="The Catalyst backoffice product database with its tenant switcher open" data-i18n-alt="projects.8" loading="lazy" decoding="async" /></figure>
+          </li>
+          <li class="chapter" data-chapter="2">
+            <p class="chapter-meta mono"><span class="chapter-num">03</span> 2023–2026</p>
+            <h3><span data-i18n="projects.9">Komdigi: national HR platform</span></h3>
+            <p><span data-i18n="projects.10">The occupation map, SKKNI competency standards and role-based access for the national digital HR platform, plus its security hardening.</span></p>
+            <ul class="tags"><li>Laravel</li><li>React</li><li>RBAC</li><li>Security</li></ul>
+            <figure class="chapter-shot"><img src="assets/images/highlights/komdigi-portal.jpg" srcset="assets/images/highlights/komdigi-portal-900.jpg 900w, assets/images/highlights/komdigi-portal.jpg 1514w" sizes="(max-width: 768px) calc(100vw - 2.5rem), 1px" width="1514" height="1009" alt="The public portal of the Komdigi national digital HR platform" data-i18n-alt="projects.11" loading="lazy" decoding="async" /></figure>
+          </li>
+          </ol>
+          <div class="chapters-frame">
+            <figure class="chapters-shot is-on" data-chapter="0"><img src="assets/images/highlights/jamtangan-storefront.jpg" srcset="assets/images/highlights/jamtangan-storefront-900.jpg 900w, assets/images/highlights/jamtangan-storefront.jpg 1800w" sizes="(max-width: 768px) 1px, (max-width: 1180px) 50vw, 580px" width="1800" height="1021" alt="The Jamtangan.com storefront home page" data-i18n-alt="projects.12" loading="lazy" decoding="async" /></figure>
+            <figure class="chapters-shot" data-chapter="1"><img src="assets/images/highlights/xms-switcher.jpg" srcset="assets/images/highlights/xms-switcher-900.jpg 900w, assets/images/highlights/xms-switcher.jpg 1800w" sizes="(max-width: 768px) 1px, (max-width: 1180px) 50vw, 580px" width="1800" height="1025" alt="The Catalyst backoffice product database with its tenant switcher open" data-i18n-alt="projects.13" loading="lazy" decoding="async" /></figure>
+            <figure class="chapters-shot" data-chapter="2"><img src="assets/images/highlights/komdigi-portal.jpg" srcset="assets/images/highlights/komdigi-portal-900.jpg 900w, assets/images/highlights/komdigi-portal.jpg 1514w" sizes="(max-width: 768px) 1px, (max-width: 1180px) 50vw, 580px" width="1514" height="1009" alt="The public portal of the Komdigi national digital HR platform" data-i18n-alt="projects.14" loading="lazy" decoding="async" /></figure>
+          </div>
         </div>
       </div>
     </section>
@@ -483,22 +535,21 @@
     <section class="section section-alt" id="domains">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow mono">04. <span data-lang-content="en">domains</span><span data-lang-content="id">domain</span></p>
+          <p class="eyebrow mono">05. <span data-i18n="domains.1">domains</span></p>
           <h2>
-            <span data-lang-content="en">Domains I've Built</span>
-            <span data-lang-content="id">Domain yang Pernah Saya Bangun</span>
+            <span data-i18n="domains.2">Domains I've Built</span>
           </h2>
         </header>
 
         <div class="domains-grid">
-          <article class="domain-card reveal"><span class="d-icon">📦</span><h3><span data-lang-content="en">Product &amp; Catalog</span><span data-lang-content="id">Produk &amp; Katalog</span></h3><p><span data-lang-content="en">Catalog, items, search, listing &amp; marketplace sellers.</span><span data-lang-content="id">Katalog, item, pencarian, listing &amp; seller marketplace.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">🛒</span><h3><span data-lang-content="en">Order &amp; Checkout</span><span data-lang-content="id">Order &amp; Checkout</span></h3><p><span data-lang-content="en">Cart, checkout, vouchers, flash &amp; event sales, returns.</span><span data-lang-content="id">Keranjang, checkout, voucher, flash &amp; event sale, retur.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">💳</span><h3><span data-lang-content="en">Payment &amp; Finance</span><span data-lang-content="id">Pembayaran &amp; Keuangan</span></h3><p><span data-lang-content="en">Gateways, bank H2H, MT940, SAP journals, reimbursement.</span><span data-lang-content="id">Gateway, H2H bank, MT940, jurnal SAP, reimbursement.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">📊</span><h3><span data-lang-content="en">Inventory &amp; Stock</span><span data-lang-content="id">Inventaris &amp; Stok</span></h3><p><span data-lang-content="en">Stock, purchasing, transfers, OOS reduction logic.</span><span data-lang-content="id">Stok, pembelian, transfer, logika pengurangan OOS.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">🚚</span><h3><span data-lang-content="en">Logistics &amp; Fulfillment</span><span data-lang-content="id">Logistik &amp; Fulfillment</span></h3><p><span data-lang-content="en">JNE, J&amp;T, SiCepat, GoSend, Grab &amp; omnichannel shipping.</span><span data-lang-content="id">JNE, J&amp;T, SiCepat, GoSend, Grab &amp; pengiriman omnichannel.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">🧾</span><h3>Retail POS</h3><p><span data-lang-content="en">Store POS for retail &amp; building-material chains.</span><span data-lang-content="id">POS toko untuk retail &amp; jaringan toko bangunan.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">🏢</span><h3>Multi-Tenant SaaS</h3><p><span data-lang-content="en">Tenant isolation, switching, UAM &amp; legacy adapters.</span><span data-lang-content="id">Isolasi tenant, switching, UAM &amp; legacy adapter.</span></p></article>
-          <article class="domain-card reveal"><span class="d-icon">🏛️</span><h3><span data-lang-content="en">Government &amp; Enterprise</span><span data-lang-content="id">Pemerintahan &amp; Enterprise</span></h3><p><span data-lang-content="en">National HR platform, ERP/SAP sync, insurance, lab systems.</span><span data-lang-content="id">Platform SDM nasional, sinkronisasi ERP/SAP, asuransi, sistem lab.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">📦</span><h3><span data-i18n="domains.3">Product &amp; Catalog</span></h3><p><span data-i18n="domains.4">Catalog, items, search, listing &amp; marketplace sellers.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">🛒</span><h3><span data-i18n="domains.5">Order &amp; Checkout</span></h3><p><span data-i18n="domains.6">Cart, checkout, vouchers, flash &amp; event sales, returns.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">💳</span><h3><span data-i18n="domains.7">Payment &amp; Finance</span></h3><p><span data-i18n="domains.8">Gateways, bank H2H, MT940, SAP journals, reimbursement.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">📊</span><h3><span data-i18n="domains.9">Inventory &amp; Stock</span></h3><p><span data-i18n="domains.10">Stock, purchasing, transfers, OOS reduction logic.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">🚚</span><h3><span data-i18n="domains.11">Logistics &amp; Fulfillment</span></h3><p><span data-i18n="domains.12">JNE, J&amp;T, SiCepat, GoSend, Grab &amp; omnichannel shipping.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">🧾</span><h3>Retail POS</h3><p><span data-i18n="domains.13">Store POS for retail &amp; building-material chains.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">🏢</span><h3>Multi-Tenant SaaS</h3><p><span data-i18n="domains.14">Tenant isolation, switching, UAM &amp; legacy adapters.</span></p></article>
+          <article class="domain-card reveal"><span class="d-icon">🏛️</span><h3><span data-i18n="domains.15">Government &amp; Enterprise</span></h3><p><span data-i18n="domains.16">National HR platform, ERP/SAP sync, insurance, lab systems.</span></p></article>
         </div>
       </div>
     </section>
@@ -507,19 +558,17 @@
     <section class="section section-alt" id="portfolio">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow mono">05. <span data-lang-content="en">portfolio</span><span data-lang-content="id">portofolio</span></p>
+          <p class="eyebrow mono">06. <span data-i18n="portfolio.1">portfolio</span></p>
           <h2>
-            <span data-lang-content="en">Visual Showcase</span>
-            <span data-lang-content="id">Galeri Visual</span>
+            <span data-i18n="portfolio.2">Visual Showcase</span>
           </h2>
           <p class="section-sub">
-            <span data-lang-content="en">Real screenshots from systems I've built and maintained. Click any image to zoom.</span>
-            <span data-lang-content="id">Tangkapan layar asli dari sistem yang saya bangun dan kelola. Klik gambar untuk memperbesar.</span>
+            <span data-i18n="portfolio.3">Real screenshots from systems I've built and maintained. Click any image to zoom.</span>
           </p>
         </header>
 
         <div class="filter-bar reveal" role="group" aria-label="Filter portfolio">
-          <button type="button" class="chip active" data-filter="all"><span data-lang-content="en">All</span><span data-lang-content="id">Semua</span></button>
+          <button type="button" class="chip active" data-filter="all"><span data-i18n="portfolio.4">All</span></button>
           <button type="button" class="chip" data-filter="commerce">E-Commerce</button>
           <button type="button" class="chip" data-filter="pos">POS</button>
           <button type="button" class="chip" data-filter="backoffice">Backoffice</button>
@@ -530,97 +579,97 @@
           <!-- E-Commerce -->
           <figure class="shot reveal" data-cat="commerce">
             <button type="button" class="shot-btn"><img src="assets/images/Jamtangan.com/Screenshot%202026-07-29%20at%2012.15.13.png" alt="Jamtangan.com storefront" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>Jamtangan.com Storefront</strong><span><span data-lang-content="en">E-commerce web &amp; app backend (PHP → Go redesign)</span><span data-lang-content="id">Backend web &amp; app e-commerce (redesain PHP → Go)</span></span></figcaption>
+            <figcaption><strong>Jamtangan.com Storefront</strong><span><span data-i18n="portfolio.5">E-commerce web &amp; app backend (PHP → Go redesign)</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="commerce">
             <button type="button" class="shot-btn"><img src="assets/images/Voila.id/Screenshot%202026-07-29%20at%2012.03.17.png" alt="Voila.id storefront" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>Voila.id Storefront</strong><span><span data-lang-content="en">Luxury fashion e-commerce &amp; marketplace</span><span data-lang-content="id">E-commerce &amp; marketplace fesyen mewah</span></span></figcaption>
+            <figcaption><strong>Voila.id Storefront</strong><span><span data-i18n="portfolio.6">Luxury fashion e-commerce &amp; marketplace</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="commerce">
             <button type="button" class="shot-btn"><img src="assets/images/Voila%20-%20reseller/Screenshot%202026-07-29%20at%2012.02.55.png" alt="Voila reseller platform" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong><span data-lang-content="en">Voila Reseller Platform</span><span data-lang-content="id">Platform Reseller Voila</span></strong><span><span data-lang-content="en">Reseller promotion points &amp; integration (Go)</span><span data-lang-content="id">Promotion point &amp; integrasi reseller (Go)</span></span></figcaption>
+            <figcaption><strong><span data-i18n="portfolio.7">Voila Reseller Platform</span></strong><span><span data-i18n="portfolio.8">Reseller promotion points &amp; integration (Go)</span></span></figcaption>
           </figure>
 
           <!-- POS -->
           <figure class="shot reveal" data-cat="pos">
             <button type="button" class="shot-btn"><img src="assets/images/Akses%20Toko/Screenshot%202026-10-07%20at%2016.14.12.png" alt="AksesToko retail POS and financing" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>AksesToko Retail POS &amp; Financing</strong><span><span data-lang-content="en">Building material POS &amp; digital credit (PT Solusi Bangun Indonesia)</span><span data-lang-content="id">POS toko bangunan &amp; digital credit (PT Solusi Bangun Indonesia)</span></span></figcaption>
+            <figcaption><strong>AksesToko Retail POS &amp; Financing</strong><span><span data-i18n="portfolio.9">Building material POS &amp; digital credit (PT Solusi Bangun Indonesia)</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="pos">
             <button type="button" class="shot-btn"><img src="assets/images/Akses%20Toko/Screenshot%202026-10-07%20at%2016.13.29.png" alt="AksesToko store login portal" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>AksesToko Merchant Portal</strong><span><span data-lang-content="en">Multi-regional retail store authentication</span><span data-lang-content="id">Autentikasi toko retail jaringan multi-regional</span></span></figcaption>
+            <figcaption><strong>AksesToko Merchant Portal</strong><span><span data-i18n="portfolio.10">Multi-regional retail store authentication</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="pos">
             <button type="button" class="shot-btn"><img src="assets/images/POS%20-%20Jamtangan/Screenshot%202026-07-29%20at%2012.08.42.png" alt="Jamtangan POS system" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>Jamtangan POS Checkout</strong><span><span data-lang-content="en">In-store retail checkout &amp; terminal workflow</span><span data-lang-content="id">Kasir toko retail &amp; alur terminal checkout</span></span></figcaption>
+            <figcaption><strong>Jamtangan POS Checkout</strong><span><span data-i18n="portfolio.11">In-store retail checkout &amp; terminal workflow</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="pos">
             <button type="button" class="shot-btn"><img src="assets/images/POS%20-%20Jamtangan/Screenshot%202026-07-29%20at%2012.12.32.png" alt="Catalyst unified POS operations" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>Catalyst POS Operations</strong><span><span data-lang-content="en">Unified multi-tenant cart, order &amp; invoice index</span><span data-lang-content="id">Keranjang, order index &amp; invoice multi-tenant</span></span></figcaption>
+            <figcaption><strong>Catalyst POS Operations</strong><span><span data-i18n="portfolio.12">Unified multi-tenant cart, order &amp; invoice index</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="pos">
             <button type="button" class="shot-btn"><img src="assets/images/POS%20-%20Voila/Screenshot%202026-07-29%20at%2012.13.27.png" alt="Voila POS catalog" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>Voila POS Catalog</strong><span><span data-lang-content="en">Luxury retail product catalog &amp; barcode checkout</span><span data-lang-content="id">Katalog produk retail luxury &amp; kasir barcode</span></span></figcaption>
+            <figcaption><strong>Voila POS Catalog</strong><span><span data-i18n="portfolio.13">Luxury retail product catalog &amp; barcode checkout</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="pos">
             <button type="button" class="shot-btn"><img src="assets/images/POS%20-%20Voila/Screenshot%202026-07-29%20at%2012.02.38.png" alt="Voila POS login" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>Voila POS Authentication</strong><span><span data-lang-content="en">Store clerk Google Workspace SSO login</span><span data-lang-content="id">Login kasir toko dengan Google Workspace SSO</span></span></figcaption>
+            <figcaption><strong>Voila POS Authentication</strong><span><span data-i18n="portfolio.14">Store clerk Google Workspace SSO login</span></span></figcaption>
           </figure>
 
           <!-- Backoffice -->
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/XMS%20-%20Voila/Screenshot%202026-07-29%20at%2012.06.11.png" alt="XMS Catalyst backoffice Voila store" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>XMS Catalyst Backoffice</strong><span><span data-lang-content="en">Orders, fulfillment, stock transfers &amp; marketplace</span><span data-lang-content="id">Order, fulfillment, transfer stok &amp; marketplace</span></span></figcaption>
+            <figcaption><strong>XMS Catalyst Backoffice</strong><span><span data-i18n="portfolio.15">Orders, fulfillment, stock transfers &amp; marketplace</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/XMS%20-%20Voila/Screenshot%202026-07-29%20at%2012.08.11.png" alt="XMS multi-tenant switcher" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong><span data-lang-content="en">XMS Multi-Tenant Switcher</span><span data-lang-content="id">XMS Multi-Tenant Switcher</span></strong><span><span data-lang-content="en">Switch between Jamtangan &amp; Voila tenants</span><span data-lang-content="id">Berpindah antar tenant Jamtangan &amp; Voila</span></span></figcaption>
+            <figcaption><strong><span data-i18n="portfolio.16">XMS Multi-Tenant Switcher</span></strong><span><span data-i18n="portfolio.17">Switch between Jamtangan &amp; Voila tenants</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/XMS%20-%20Voila/Screenshot%202026-07-29%20at%2012.03.50.png" alt="XMS Voila portal login" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>XMS Voila Portal Login</strong><span><span data-lang-content="en">RBAC authentication for backoffice management</span><span data-lang-content="id">Autentikasi RBAC manajemen backoffice</span></span></figcaption>
+            <figcaption><strong>XMS Voila Portal Login</strong><span><span data-i18n="portfolio.18">RBAC authentication for backoffice management</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/XMSC%20-%20Catalyst/Screenshot%202026-07-29%20at%2012.07.17.png" alt="XMS Catalyst navigation menu" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>XMS Catalyst Navigation</strong><span><span data-lang-content="en">Unified modular management system menu</span><span data-lang-content="id">Menu sistem manajemen modular terpadu</span></span></figcaption>
+            <figcaption><strong>XMS Catalyst Navigation</strong><span><span data-i18n="portfolio.19">Unified modular management system menu</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/XMSC%20-%20Catalyst/xmsc.png" alt="XMS Catalyst gateway login" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>XMS Catalyst Gateway</strong><span><span data-lang-content="en">Enterprise all-in-one portal login</span><span data-lang-content="id">Portal login terpadu skala enterprise</span></span></figcaption>
+            <figcaption><strong>XMS Catalyst Gateway</strong><span><span data-i18n="portfolio.20">Enterprise all-in-one portal login</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/Inventory%20-%20Jamtangan/inventory.png" alt="Inventory management system" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong><span data-lang-content="en">Inventory Management System</span><span data-lang-content="id">Sistem Manajemen Inventaris</span></strong><span><span data-lang-content="en">Stock, purchasing, transfers &amp; returns</span><span data-lang-content="id">Stok, pembelian, transfer &amp; retur</span></span></figcaption>
+            <figcaption><strong><span data-i18n="portfolio.21">Inventory Management System</span></strong><span><span data-i18n="portfolio.22">Stock, purchasing, transfers &amp; returns</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/Jamtangan%20-%20Webtools/Screenshot%202026-07-29%20at%2012.24.25.png" alt="Internal operations tools" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong><span data-lang-content="en">Internal Operations Tools</span><span data-lang-content="id">Tools Operasional Internal</span></strong><span><span data-lang-content="en">Back-office tooling for daily operations</span><span data-lang-content="id">Tools back-office untuk operasional harian</span></span></figcaption>
+            <figcaption><strong><span data-i18n="portfolio.23">Internal Operations Tools</span></strong><span><span data-i18n="portfolio.24">Back-office tooling for daily operations</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="backoffice">
             <button type="button" class="shot-btn"><img src="assets/images/Jamtangan%20-%20Webtools/webtools.png" alt="Webtools and spec editor" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong><span data-lang-content="en">Webtools &amp; Spec Editor</span><span data-lang-content="id">Webtools &amp; Editor Spesifikasi</span></strong><span><span data-lang-content="en">Product spec management &amp; event campaign setup</span><span data-lang-content="id">Manajemen spesifikasi produk &amp; pengaturan event</span></span></figcaption>
+            <figcaption><strong><span data-i18n="portfolio.25">Webtools &amp; Spec Editor</span></strong><span><span data-i18n="portfolio.26">Product spec management &amp; event campaign setup</span></span></figcaption>
           </figure>
 
           <!-- Enterprise & Gov -->
           <figure class="shot reveal" data-cat="enterprise">
             <button type="button" class="shot-btn"><img src="assets/images/standar.sdmdigital.id/Screenshot%202026-10-07%20at%2016.11.03.png" alt="Komdigi national digital HR platform" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong><span data-lang-content="en">National Digital HR Platform</span><span data-lang-content="id">Platform SDM Digital Nasional</span></strong><span><span data-lang-content="en">SKKNI, KKNI &amp; Occupation Map portal (Komdigi)</span><span data-lang-content="id">Portal SKKNI, KKNI &amp; Peta Okupasi (Komdigi)</span></span></figcaption>
+            <figcaption><strong><span data-i18n="portfolio.27">National Digital HR Platform</span></strong><span><span data-i18n="portfolio.28">SKKNI, KKNI &amp; Occupation Map portal (Komdigi)</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="enterprise">
             <button type="button" class="shot-btn"><img src="assets/images/standar.sdmdigital.id/WhatsApp%20Image%202026-10-07%20at%2016.24.29.jpeg" alt="SISLATKERNAS SKKNI backoffice admin" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>SISLATKERNAS Backoffice</strong><span><span data-lang-content="en">SKKNI committee &amp; verification workflow (Komdigi)</span><span data-lang-content="id">Alur tim perumus &amp; verifikasi SKKNI (Komdigi)</span></span></figcaption>
+            <figcaption><strong>SISLATKERNAS Backoffice</strong><span><span data-i18n="portfolio.29">SKKNI committee &amp; verification workflow (Komdigi)</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="enterprise">
             <button type="button" class="shot-btn"><img src="assets/images/ABM%20Insurance/Screenshot%202026-10-07%20at%2016.12.00.png" alt="ABM insurance management task list" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>ABM Insurance Tasks</strong><span><span data-lang-content="en">New policy &amp; renewal approval lifecycle</span><span data-lang-content="id">Siklus persetujuan new policy &amp; renewal</span></span></figcaption>
+            <figcaption><strong>ABM Insurance Tasks</strong><span><span data-i18n="portfolio.30">New policy &amp; renewal approval lifecycle</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="enterprise">
             <button type="button" class="shot-btn"><img src="assets/images/ABM%20Insurance/Screenshot%202026-10-07%20at%2016.12.18.png" alt="ABM insurance management login" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>ABM Insurance Portal</strong><span><span data-lang-content="en">Enterprise insurance system authentication</span><span data-lang-content="id">Autentikasi sistem asuransi enterprise</span></span></figcaption>
+            <figcaption><strong>ABM Insurance Portal</strong><span><span data-i18n="portfolio.31">Enterprise insurance system authentication</span></span></figcaption>
           </figure>
           <figure class="shot reveal" data-cat="enterprise">
             <button type="button" class="shot-btn"><img src="assets/images/ICRI/WhatsApp%20Image%202026-10-07%20at%2016.19.17.jpeg" alt="ICRI lab testing research system" loading="lazy" decoding="async" /><span class="zoom"><svg class="icon"><use href="#i-zoom"/></svg></span></button>
-            <figcaption><strong>12RI / ICRI Research &amp; Lab System</strong><span><span data-lang-content="en">Lab test workflows, ASTM/SNI standards (Semen Indonesia Group)</span><span data-lang-content="id">Alur uji laboratorium, standar ASTM/SNI (Semen Indonesia Group)</span></span></figcaption>
+            <figcaption><strong>12RI / ICRI Research &amp; Lab System</strong><span><span data-i18n="portfolio.32">Lab test workflows, ASTM/SNI standards (Semen Indonesia Group)</span></span></figcaption>
           </figure>
         </div>
       </div>
@@ -630,39 +679,38 @@
     <section class="section" id="skills">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow mono">06. <span data-lang-content="en">skills</span><span data-lang-content="id">keahlian</span></p>
+          <p class="eyebrow mono">07. <span data-i18n="skills.1">skills</span></p>
           <h2>
-            <span data-lang-content="en">Technical Skills</span>
-            <span data-lang-content="id">Keahlian Teknis</span>
+            <span data-i18n="skills.2">Technical Skills</span>
           </h2>
         </header>
 
         <div class="filter-bar reveal" role="group" aria-label="Filter skills">
-          <button type="button" class="chip active" data-skill-filter="all"><span data-lang-content="en">All</span><span data-lang-content="id">Semua</span></button>
-          <button type="button" class="chip" data-skill-filter="lang"><span data-lang-content="en">Languages</span><span data-lang-content="id">Bahasa</span></button>
+          <button type="button" class="chip active" data-skill-filter="all"><span data-i18n="skills.3">All</span></button>
+          <button type="button" class="chip" data-skill-filter="lang"><span data-i18n="skills.4">Languages</span></button>
           <button type="button" class="chip" data-skill-filter="backend">Backend</button>
-          <button type="button" class="chip" data-skill-filter="db"><span data-lang-content="en">Databases &amp; Storage</span><span data-lang-content="id">Database &amp; Storage</span></button>
-          <button type="button" class="chip" data-skill-filter="mq"><span data-lang-content="en">Messaging &amp; Queues</span><span data-lang-content="id">Messaging &amp; Queue</span></button>
+          <button type="button" class="chip" data-skill-filter="db"><span data-i18n="skills.5">Databases &amp; Storage</span></button>
+          <button type="button" class="chip" data-skill-filter="mq"><span data-i18n="skills.6">Messaging &amp; Queues</span></button>
           <button type="button" class="chip" data-skill-filter="cloud">Cloud &amp; DevOps</button>
-          <button type="button" class="chip" data-skill-filter="arch"><span data-lang-content="en">Architecture</span><span data-lang-content="id">Arsitektur</span></button>
+          <button type="button" class="chip" data-skill-filter="arch"><span data-i18n="skills.7">Architecture</span></button>
           <button type="button" class="chip" data-skill-filter="ai">AI/ML</button>
         </div>
 
         <div class="skills-groups" id="skillsGroups">
           <div class="skill-group reveal" data-group="lang">
-            <h3><span data-lang-content="en">Languages</span><span data-lang-content="id">Bahasa Pemrograman</span></h3>
+            <h3><span data-i18n="skills.8">Languages</span></h3>
             <ul class="pills"><li class="core">Go (Golang)</li><li class="core">PHP</li><li>Python</li><li>Node.js</li><li>JavaScript</li><li>Java</li><li>VB.NET</li><li>SQL</li></ul>
           </div>
           <div class="skill-group reveal" data-group="backend">
-            <h3><span data-lang-content="en">Backend Frameworks &amp; Frontend</span><span data-lang-content="id">Backend Framework &amp; Frontend</span></h3>
+            <h3><span data-i18n="skills.9">Backend Frameworks &amp; Frontend</span></h3>
             <ul class="pills"><li class="core">go-chi</li><li class="core">gqlgen (GraphQL)</li><li class="core">Laravel</li><li>Lumen</li><li>CodeIgniter</li><li>REST API</li><li>gRPC / Protobuf</li><li>Vue.js</li><li>React.js</li><li>Inertia</li><li>jQuery</li><li>Blade</li></ul>
           </div>
           <div class="skill-group reveal" data-group="db">
-            <h3><span data-lang-content="en">Databases &amp; Storage</span><span data-lang-content="id">Database &amp; Storage</span></h3>
+            <h3><span data-i18n="skills.10">Databases &amp; Storage</span></h3>
             <ul class="pills"><li class="core">PostgreSQL</li><li class="core">MySQL</li><li>Oracle</li><li>MS SQL Server</li><li class="core">Redis</li><li>MongoDB</li><li>FAISS (vector)</li><li>Elasticsearch</li><li>Database Design</li></ul>
           </div>
           <div class="skill-group reveal" data-group="mq">
-            <h3><span data-lang-content="en">Messaging &amp; Queues</span><span data-lang-content="id">Messaging &amp; Queue</span></h3>
+            <h3><span data-i18n="skills.11">Messaging &amp; Queues</span></h3>
             <ul class="pills"><li class="core">RabbitMQ</li><li>Direct &amp; Fanout Exchange</li><li>NSQ</li><li>Pub/Sub</li><li>Message Queue</li></ul>
           </div>
           <div class="skill-group reveal" data-group="cloud">
@@ -670,7 +718,7 @@
             <ul class="pills"><li class="core">AWS</li><li class="core">Docker</li><li>docker-compose</li><li>Git</li><li>CI/CD</li><li>SonarQube</li><li>Jaeger Tracing</li><li>Kibana</li><li>Apache Superset</li><li>Conventional Commits</li></ul>
           </div>
           <div class="skill-group reveal" data-group="arch">
-            <h3><span data-lang-content="en">Architecture &amp; Enterprise</span><span data-lang-content="id">Arsitektur &amp; Enterprise</span></h3>
+            <h3><span data-i18n="skills.12">Architecture &amp; Enterprise</span></h3>
             <ul class="pills"><li class="core">Clean Architecture</li><li class="core">Microservices</li><li>Monolith</li><li>System Design</li><li class="core">Multi-tenant SaaS</li><li>Event-driven</li><li>Distributed Systems</li><li>RBAC</li><li>SAP FICO</li><li>SAP ABAP</li><li>Oracle DBA</li></ul>
           </div>
           <div class="skill-group reveal" data-group="ai">
@@ -684,18 +732,18 @@
           <article class="edu-card reveal">
             <span class="edu-icon">🎓</span>
             <div>
-              <p class="eyebrow mono"><span data-lang-content="en">Education</span><span data-lang-content="id">Pendidikan</span></p>
-              <h3><span data-lang-content="en">B.Sc. Information Systems</span><span data-lang-content="id">S1 Sistem Informasi</span></h3>
-              <p>Universitas Dinamika <span class="muted">(<span data-lang-content="en">formerly </span>STIKOM Surabaya)</span></p>
+              <p class="eyebrow mono"><span data-i18n="skills.13">Education</span></p>
+              <h3><span data-i18n="skills.14">B.Sc. Information Systems</span></h3>
+              <p>Universitas Dinamika <span class="muted">(<span data-i18n="skills.15">formerly </span>STIKOM Surabaya)</span></p>
               <p class="muted mono">2011 — 2016</p>
             </div>
           </article>
           <article class="edu-card reveal">
             <span class="edu-icon">📜</span>
             <div>
-              <p class="eyebrow mono"><span data-lang-content="en">Certifications</span><span data-lang-content="id">Sertifikasi</span></p>
+              <p class="eyebrow mono"><span data-i18n="skills.16">Certifications</span></p>
               <h3>Oracle Database 11g OCA</h3>
-              <p><span data-lang-content="en">Administrator Certified Associate</span><span data-lang-content="id">Administrator Certified Associate</span> <span class="muted mono">· 2014</span></p>
+              <p><span data-i18n="skills.17">Administrator Certified Associate</span> <span class="muted mono">· 2014</span></p>
               <p class="muted">Professional Certification — Application Developer, SAC ITS <span class="mono">(2010–2011)</span></p>
             </div>
           </article>
@@ -707,14 +755,12 @@
     <section class="section contact" id="contact">
       <div class="container">
         <div class="contact-box reveal">
-          <p class="eyebrow mono">07. <span data-lang-content="en">contact</span><span data-lang-content="id">kontak</span></p>
+          <p class="eyebrow mono">08. <span data-i18n="contact.1">contact</span></p>
           <h2>
-            <span data-lang-content="en">Let's Build Something Together</span>
-            <span data-lang-content="id">Mari Membangun Sesuatu Bersama</span>
+            <span data-i18n="contact.2">Let's Build Something Together</span>
           </h2>
           <p class="section-sub">
-            <span data-lang-content="en">Looking for a senior backend engineer who can own architecture, ship reliably, and bring AI into the stack? My inbox is open — remote roles in Singapore, Malaysia, or anywhere.</span>
-            <span data-lang-content="id">Mencari senior backend engineer yang bisa memegang arsitektur, deliver dengan andal, dan membawa AI ke dalam stack? Silakan hubungi saya — terbuka untuk remote di Singapura, Malaysia, atau di mana saja.</span>
+            <span data-i18n="contact.3">Looking for a senior backend engineer who can own architecture, ship reliably, and bring AI into the stack? My inbox is open — remote roles in Singapore, Malaysia, or anywhere.</span>
           </p>
 
           <div class="contact-grid">
@@ -741,7 +787,7 @@
           </div>
 
           <div class="hero-cta center">
-            <a href="assets/cv/CV_Imam_Safii_EN.pdf" class="btn btn-ghost" download><svg class="icon"><use href="#i-download"/></svg><span data-lang-content="en">Download CV</span><span data-lang-content="id">Unduh CV</span></a>
+            <a href="assets/cv/CV_Imam_Safii_EN.pdf" class="btn btn-ghost" download><svg class="icon"><use href="#i-download"/></svg><span data-i18n="contact.4">Download CV</span></a>
           </div>
         </div>
       </div>
@@ -750,7 +796,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="mono">&copy; <span id="year">2026</span> Imam Safi'i · <span data-lang-content="en">Built with plain HTML, CSS &amp; JS.</span><span data-lang-content="id">Dibuat dengan HTML, CSS &amp; JS murni.</span></p>
+      <p class="mono">&copy; <span id="year">2026</span> Imam Safi'i · <span data-i18n="footer.1">Built with plain HTML, CSS &amp; JS.</span></p>
       <ul class="socials small">
         <li><a href="https://github.com/mwimam" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a></li>
         <li><a href="https://www.linkedin.com/in/imamsyafii05" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a></li>
@@ -780,6 +826,7 @@
     <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next image"><svg class="icon"><use href="#i-chev-right"/></svg></button>
   </div>
 
+  <script src="i18n.js" defer></script>
   <script src="script.js" defer></script>
 </body>
 </html>
